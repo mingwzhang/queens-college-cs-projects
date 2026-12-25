@@ -1,0 +1,657 @@
+[2026-09-30 16:25:31.213] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:25:31.221] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:25:31.289] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:25:31.289] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:25:31.319] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:25:31.319] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:25:31.319] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:25:31.319] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:25:31.319] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:25:31.319] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:25:31.324] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:25:31.324] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:25:31.325] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:25:31.329] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:25:31.330] [info] -------
+[2026-09-30 16:25:31.330] [info] Manager
+[2026-09-30 16:25:31.330] [info] -------
+[2026-09-30 16:25:31.330] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:25:47.605] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:25:47.615] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:25:47.622] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:25:47.623] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:25:47.625] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:25:47.625] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:25:47.625] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:25:47.625] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:25:47.625] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:25:47.625] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:25:47.625] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:25:47.626] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:25:47.626] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:25:47.629] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:25:47.630] [info] -------
+[2026-09-30 16:25:47.630] [info] Manager
+[2026-09-30 16:25:47.630] [info] -------
+[2026-09-30 16:25:47.630] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:26:34.850] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:26:34.858] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:26:34.865] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:26:34.865] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:26:34.867] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:26:34.867] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:26:34.867] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:26:34.868] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:26:34.868] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:26:34.868] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:26:34.868] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:26:34.868] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:26:34.868] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:26:34.871] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:26:34.872] [info] -------
+[2026-09-30 16:26:34.872] [info] Manager
+[2026-09-30 16:26:34.872] [info] -------
+[2026-09-30 16:26:34.873] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:26:39.445] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:26:39.445] [info]  - CPU time elapsed: 4.531250 s
+[2026-09-30 16:26:39.445] [info]  - real time elapsed: 4.572805 s
+[2026-09-30 16:26:39.445] [info]  - ratio sim-to-real time: 0.219
+[2026-09-30 16:26:39.445] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:26:39.445] [info]  - number of realizations: 32248
+[2026-09-30 16:26:39.445] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 16:26:39.445] [info]  - number of projections: 0
+[2026-09-30 16:26:39.445] [info]  - number of iterations: 6808
+[2026-09-30 16:28:42.174] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:28:42.185] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:28:42.193] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:28:42.193] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:28:42.197] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:28:42.197] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:28:42.197] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:28:42.197] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:28:42.197] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:28:42.197] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:28:42.197] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:28:42.198] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:28:42.198] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:28:42.203] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:28:42.204] [info] -------
+[2026-09-30 16:28:42.205] [info] Manager
+[2026-09-30 16:28:42.205] [info] -------
+[2026-09-30 16:28:42.205] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:28:48.835] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:28:48.835] [info]  - CPU time elapsed: 6.515625 s
+[2026-09-30 16:28:48.835] [info]  - real time elapsed: 6.630404 s
+[2026-09-30 16:28:48.835] [info]  - ratio sim-to-real time: 0.151
+[2026-09-30 16:28:48.835] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:28:48.835] [info]  - number of realizations: 32248
+[2026-09-30 16:28:48.835] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 16:28:48.835] [info]  - number of projections: 0
+[2026-09-30 16:28:48.835] [info]  - number of iterations: 6808
+[2026-09-30 16:29:01.131] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:29:01.140] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:29:01.148] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:29:01.148] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:29:01.151] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:29:01.151] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:29:01.151] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:29:01.151] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:29:01.151] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:29:01.151] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:29:01.151] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:29:01.151] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:29:01.151] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:29:01.155] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:29:01.156] [info] -------
+[2026-09-30 16:29:01.156] [info] Manager
+[2026-09-30 16:29:01.156] [info] -------
+[2026-09-30 16:29:01.156] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:31:49.591] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:31:49.599] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:31:49.608] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:31:49.609] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:31:49.611] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:31:49.612] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:31:49.612] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:31:49.612] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:31:49.612] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:31:49.612] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:31:49.612] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:31:49.612] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:31:49.612] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:31:49.616] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:31:49.617] [info] -------
+[2026-09-30 16:31:49.617] [info] Manager
+[2026-09-30 16:31:49.617] [info] -------
+[2026-09-30 16:31:49.617] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:32:01.507] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:32:01.517] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:32:01.524] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:32:01.524] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:32:01.527] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:32:01.527] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:32:01.527] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:32:01.528] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:32:01.528] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:32:01.528] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:32:01.528] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:32:01.528] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:32:01.528] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:32:01.533] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:32:01.535] [info] -------
+[2026-09-30 16:32:01.535] [info] Manager
+[2026-09-30 16:32:01.535] [info] -------
+[2026-09-30 16:32:01.535] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:32:07.595] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:32:07.595] [info]  - CPU time elapsed: 5.968750 s
+[2026-09-30 16:32:07.595] [info]  - real time elapsed: 6.059936 s
+[2026-09-30 16:32:07.595] [info]  - ratio sim-to-real time: 0.165
+[2026-09-30 16:32:07.595] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:32:07.595] [info]  - number of realizations: 32248
+[2026-09-30 16:32:07.595] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 16:32:07.595] [info]  - number of projections: 0
+[2026-09-30 16:32:07.595] [info]  - number of iterations: 6808
+[2026-09-30 16:32:25.565] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:32:25.573] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:32:25.582] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:32:25.582] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:32:25.585] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:32:25.585] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:32:25.585] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:32:25.585] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:32:25.586] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:32:25.586] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:32:25.586] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:32:25.586] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:32:25.587] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:32:25.594] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:32:25.596] [info] -------
+[2026-09-30 16:32:25.596] [info] Manager
+[2026-09-30 16:32:25.596] [info] -------
+[2026-09-30 16:32:25.596] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:35:22.707] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:35:22.717] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:35:22.727] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:35:22.727] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:35:22.731] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:35:22.731] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:35:22.731] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:35:22.731] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:35:22.731] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:35:22.731] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:35:22.731] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:35:22.731] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:35:22.732] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:35:22.830] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:35:22.840] [info] -------
+[2026-09-30 16:35:22.840] [info] Manager
+[2026-09-30 16:35:22.840] [info] -------
+[2026-09-30 16:35:22.840] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:35:42.207] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:35:42.207] [info]  - CPU time elapsed: 18.578125 s
+[2026-09-30 16:35:42.207] [info]  - real time elapsed: 19.366715 s
+[2026-09-30 16:35:42.207] [info]  - ratio sim-to-real time: 0.052
+[2026-09-30 16:35:42.207] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:35:42.207] [info]  - number of realizations: 67349
+[2026-09-30 16:35:42.207] [info]  - number of steps taken / attempted: 11820 / 13882
+[2026-09-30 16:35:42.207] [info]  - number of projections: 0
+[2026-09-30 16:35:42.207] [info]  - number of iterations: 13882
+[2026-09-30 16:36:12.253] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:36:12.261] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:36:12.269] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:36:12.269] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:36:12.272] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:36:12.272] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:36:12.272] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:36:12.272] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:36:12.272] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:36:12.272] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:36:12.272] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:36:12.273] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:36:12.273] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:36:12.278] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:36:12.280] [info] -------
+[2026-09-30 16:36:12.280] [info] Manager
+[2026-09-30 16:36:12.280] [info] -------
+[2026-09-30 16:36:12.280] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:38:16.305] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:38:16.315] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:38:16.324] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:38:16.324] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:38:16.328] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:38:16.328] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:38:16.328] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:38:16.328] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:38:16.328] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:38:16.328] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:38:16.328] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:38:16.329] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:38:16.329] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:38:16.333] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:38:16.334] [info] -------
+[2026-09-30 16:38:16.334] [info] Manager
+[2026-09-30 16:38:16.334] [info] -------
+[2026-09-30 16:38:16.334] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:38:21.965] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:38:21.965] [info]  - CPU time elapsed: 5.546875 s
+[2026-09-30 16:38:21.965] [info]  - real time elapsed: 5.630828 s
+[2026-09-30 16:38:21.965] [info]  - ratio sim-to-real time: 0.178
+[2026-09-30 16:38:21.965] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:38:21.965] [info]  - number of realizations: 32248
+[2026-09-30 16:38:21.965] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 16:38:21.965] [info]  - number of projections: 0
+[2026-09-30 16:38:21.965] [info]  - number of iterations: 6808
+[2026-09-30 16:38:34.283] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:38:34.291] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:38:34.299] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:38:34.299] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:38:34.302] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:38:34.302] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:38:34.302] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:38:34.302] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:38:34.302] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:38:34.302] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:38:34.302] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:38:34.302] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:38:34.302] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:38:34.392] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:38:34.397] [info] -------
+[2026-09-30 16:38:34.398] [info] Manager
+[2026-09-30 16:38:34.398] [info] -------
+[2026-09-30 16:38:34.398] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:38:40.602] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:38:40.602] [info]  - CPU time elapsed: 6.062500 s
+[2026-09-30 16:38:40.602] [info]  - real time elapsed: 6.204648 s
+[2026-09-30 16:38:40.602] [info]  - ratio sim-to-real time: 0.161
+[2026-09-30 16:38:40.602] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:38:40.602] [info]  - number of realizations: 32248
+[2026-09-30 16:38:40.602] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 16:38:40.602] [info]  - number of projections: 0
+[2026-09-30 16:38:40.602] [info]  - number of iterations: 6808
+[2026-09-30 16:39:42.525] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:39:42.535] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:39:42.544] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:39:42.544] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:39:42.547] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:39:42.547] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:39:42.547] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:39:42.547] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:39:42.548] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:39:42.548] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:39:42.548] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:39:42.548] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:39:42.548] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:39:42.552] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:39:42.553] [info] -------
+[2026-09-30 16:39:42.553] [info] Manager
+[2026-09-30 16:39:42.553] [info] -------
+[2026-09-30 16:39:42.553] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:39:48.651] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:39:48.651] [info]  - CPU time elapsed: 6.000000 s
+[2026-09-30 16:39:48.651] [info]  - real time elapsed: 6.097841 s
+[2026-09-30 16:39:48.651] [info]  - ratio sim-to-real time: 0.164
+[2026-09-30 16:39:48.651] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:39:48.651] [info]  - number of realizations: 32248
+[2026-09-30 16:39:48.651] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 16:39:48.651] [info]  - number of projections: 0
+[2026-09-30 16:39:48.651] [info]  - number of iterations: 6808
+[2026-09-30 16:42:30.094] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:42:30.103] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:42:30.110] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:42:30.110] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:42:30.113] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:42:30.114] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:42:30.114] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:42:30.114] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:42:30.114] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:42:30.114] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:42:30.114] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:42:30.114] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:42:30.114] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:43:14.581] [info] Updating Model file from 30000 to latest format...
+[2026-09-30 16:43:14.591] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 16:43:14.601] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 16:43:14.601] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 16:43:14.606] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 16:43:14.606] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 16:43:14.606] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 16:43:14.606] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 16:43:14.606] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 16:43:14.606] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 16:43:14.606] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 16:43:14.607] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-09-30 16:43:14.607] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-09-30 16:43:14.613] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 16:43:14.614] [info] -------
+[2026-09-30 16:43:14.614] [info] Manager
+[2026-09-30 16:43:14.614] [info] -------
+[2026-09-30 16:43:14.614] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 16:43:26.401] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:43:26.401] [info]  - CPU time elapsed: 11.656250 s
+[2026-09-30 16:43:26.401] [info]  - real time elapsed: 11.786500 s
+[2026-09-30 16:43:26.401] [info]  - ratio sim-to-real time: 0.085
+[2026-09-30 16:43:26.401] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:43:26.401] [info]  - number of realizations: 65800
+[2026-09-30 16:43:26.401] [info]  - number of steps taken / attempted: 10575 / 13806
+[2026-09-30 16:43:26.401] [info]  - number of projections: 0
+[2026-09-30 16:43:26.401] [info]  - number of iterations: 13806
+[2026-09-30 16:58:44.043] [info] Integration complete at final time 1.00 s.
+[2026-09-30 16:58:44.043] [info]  - CPU time elapsed: 1917.015625 s
+[2026-09-30 16:58:44.043] [info]  - real time elapsed: 1976.413165 s
+[2026-09-30 16:58:44.043] [info]  - ratio sim-to-real time: 0.001
+[2026-09-30 16:58:44.043] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 16:58:44.043] [info]  - number of realizations: 7654325
+[2026-09-30 16:58:44.043] [info]  - number of steps taken / attempted: 1490584 / 1540935
+[2026-09-30 16:58:44.043] [info]  - number of projections: 0
+[2026-09-30 16:58:44.043] [info]  - number of iterations: 1540935
+[2026-09-30 17:15:45.015] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:15:45.100] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:15:45.100] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:15:45.138] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:15:45.138] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:15:45.138] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:15:45.138] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:15:45.138] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:15:45.138] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:15:45.138] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:16:13.986] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:16:13.996] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:16:13.996] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:16:13.999] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:16:13.999] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:16:13.999] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:16:13.999] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:16:13.999] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:16:13.999] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:16:14.000] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:16:14.006] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:16:14.007] [info] -------
+[2026-09-30 17:16:14.007] [info] Manager
+[2026-09-30 17:16:14.007] [info] -------
+[2026-09-30 17:16:14.007] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:16:42.895] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:16:42.895] [info]  - CPU time elapsed: 27.953125 s
+[2026-09-30 17:16:42.895] [info]  - real time elapsed: 28.888157 s
+[2026-09-30 17:16:42.895] [info]  - ratio sim-to-real time: 0.035
+[2026-09-30 17:16:42.895] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:16:42.895] [info]  - number of realizations: 140073
+[2026-09-30 17:16:42.896] [info]  - number of steps taken / attempted: 18004 / 30517
+[2026-09-30 17:16:42.896] [info]  - number of projections: 0
+[2026-09-30 17:16:42.896] [info]  - number of iterations: 30517
+[2026-09-30 17:17:01.779] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:17:01.789] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:17:01.789] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:17:01.792] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:17:01.792] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:17:01.792] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:17:01.792] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:17:01.792] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:17:01.792] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:17:01.793] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:17:01.801] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:17:01.802] [info] -------
+[2026-09-30 17:17:01.802] [info] Manager
+[2026-09-30 17:17:01.802] [info] -------
+[2026-09-30 17:17:01.802] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:17:27.831] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:17:27.831] [info]  - CPU time elapsed: 25.421875 s
+[2026-09-30 17:17:27.831] [info]  - real time elapsed: 26.028794 s
+[2026-09-30 17:17:27.831] [info]  - ratio sim-to-real time: 0.038
+[2026-09-30 17:17:27.831] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:17:27.831] [info]  - number of realizations: 140073
+[2026-09-30 17:17:27.831] [info]  - number of steps taken / attempted: 18004 / 30517
+[2026-09-30 17:17:27.831] [info]  - number of projections: 0
+[2026-09-30 17:17:27.831] [info]  - number of iterations: 30517
+[2026-09-30 17:18:54.981] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:18:54.991] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:18:54.991] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:18:54.995] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:18:54.995] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:18:54.995] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:18:54.995] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:18:54.995] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:18:54.995] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:18:54.995] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:18:55.064] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:19:35.820] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:19:35.830] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:19:35.830] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:19:35.834] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:19:35.834] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:19:35.834] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:19:35.834] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:19:35.834] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:19:35.834] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:19:35.834] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:19:35.923] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:20:11.839] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:20:11.847] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:20:11.847] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:20:11.850] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:20:11.850] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:20:11.851] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:20:11.851] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:20:11.851] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:20:11.851] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:20:11.851] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:20:11.857] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:20:11.858] [info] -------
+[2026-09-30 17:20:11.859] [info] Manager
+[2026-09-30 17:20:11.859] [info] -------
+[2026-09-30 17:20:11.859] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:22:14.664] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:22:14.674] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:22:14.674] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:22:14.680] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:22:14.680] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:22:14.680] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:22:14.680] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:22:14.680] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:22:14.680] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:22:14.680] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:22:14.688] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:22:14.690] [info] -------
+[2026-09-30 17:22:14.690] [info] Manager
+[2026-09-30 17:22:14.690] [info] -------
+[2026-09-30 17:22:14.690] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:22:20.433] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:22:20.433] [info]  - CPU time elapsed: 5.718750 s
+[2026-09-30 17:22:20.433] [info]  - real time elapsed: 5.742925 s
+[2026-09-30 17:22:20.433] [info]  - ratio sim-to-real time: 0.174
+[2026-09-30 17:22:20.433] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:22:20.433] [info]  - number of realizations: 32248
+[2026-09-30 17:22:20.433] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 17:22:20.433] [info]  - number of projections: 0
+[2026-09-30 17:22:20.433] [info]  - number of iterations: 6808
+[2026-09-30 17:22:46.107] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:22:46.114] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:22:46.115] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:22:46.118] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:22:46.118] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:22:46.118] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:22:46.118] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:22:46.118] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:22:46.118] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:22:46.118] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:22:46.123] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:22:46.124] [info] -------
+[2026-09-30 17:22:46.124] [info] Manager
+[2026-09-30 17:22:46.124] [info] -------
+[2026-09-30 17:22:46.124] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:22:52.043] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:22:52.043] [info]  - CPU time elapsed: 5.796875 s
+[2026-09-30 17:22:52.043] [info]  - real time elapsed: 5.918525 s
+[2026-09-30 17:22:52.043] [info]  - ratio sim-to-real time: 0.169
+[2026-09-30 17:22:52.043] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:22:52.043] [info]  - number of realizations: 32248
+[2026-09-30 17:22:52.043] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 17:22:52.043] [info]  - number of projections: 0
+[2026-09-30 17:22:52.043] [info]  - number of iterations: 6808
+[2026-09-30 17:23:42.116] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:23:42.124] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:23:42.124] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:23:42.127] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:23:42.127] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:23:42.127] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:23:42.127] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:23:42.127] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:23:42.127] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:23:42.127] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:23:42.133] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:23:42.134] [info] -------
+[2026-09-30 17:23:42.134] [info] Manager
+[2026-09-30 17:23:42.134] [info] -------
+[2026-09-30 17:23:42.134] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:23:48.688] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:23:48.688] [info]  - CPU time elapsed: 6.296875 s
+[2026-09-30 17:23:48.688] [info]  - real time elapsed: 6.553741 s
+[2026-09-30 17:23:48.688] [info]  - ratio sim-to-real time: 0.153
+[2026-09-30 17:23:48.688] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:23:48.688] [info]  - number of realizations: 32248
+[2026-09-30 17:23:48.688] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 17:23:48.688] [info]  - number of projections: 0
+[2026-09-30 17:23:48.688] [info]  - number of iterations: 6808
+[2026-09-30 17:24:46.501] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:24:46.509] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:24:46.509] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:24:46.512] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:24:46.512] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:24:46.512] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:24:46.512] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:24:46.512] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:24:46.512] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:24:46.512] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:24:46.517] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:24:46.519] [info] -------
+[2026-09-30 17:24:46.519] [info] Manager
+[2026-09-30 17:24:46.519] [info] -------
+[2026-09-30 17:24:46.519] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:24:53.449] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:24:53.449] [info]  - CPU time elapsed: 6.765625 s
+[2026-09-30 17:24:53.449] [info]  - real time elapsed: 6.930772 s
+[2026-09-30 17:24:53.449] [info]  - ratio sim-to-real time: 0.144
+[2026-09-30 17:24:53.449] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:24:53.449] [info]  - number of realizations: 32248
+[2026-09-30 17:24:53.449] [info]  - number of steps taken / attempted: 5015 / 6808
+[2026-09-30 17:24:53.449] [info]  - number of projections: 0
+[2026-09-30 17:24:53.449] [info]  - number of iterations: 6808
+[2026-09-30 17:25:54.075] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:25:54.084] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:25:54.084] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:25:54.088] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:25:54.088] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:25:54.088] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:25:54.088] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:25:54.088] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:25:54.088] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:25:54.088] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:25:54.093] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:25:54.095] [info] -------
+[2026-09-30 17:25:54.095] [info] Manager
+[2026-09-30 17:25:54.095] [info] -------
+[2026-09-30 17:25:54.095] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:26:19.122] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:26:19.122] [info]  - CPU time elapsed: 24.781250 s
+[2026-09-30 17:26:19.122] [info]  - real time elapsed: 25.027429 s
+[2026-09-30 17:26:19.122] [info]  - ratio sim-to-real time: 0.040
+[2026-09-30 17:26:19.122] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:26:19.122] [info]  - number of realizations: 140073
+[2026-09-30 17:26:19.122] [info]  - number of steps taken / attempted: 18004 / 30517
+[2026-09-30 17:26:19.122] [info]  - number of projections: 0
+[2026-09-30 17:26:19.122] [info]  - number of iterations: 30517
+[2026-09-30 17:27:44.206] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:27:44.216] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:27:44.217] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:27:44.222] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:27:44.222] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:27:44.222] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:27:44.222] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:27:44.222] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:27:44.222] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:27:44.222] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:27:44.229] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:27:44.231] [info] -------
+[2026-09-30 17:27:44.231] [info] Manager
+[2026-09-30 17:27:44.231] [info] -------
+[2026-09-30 17:27:44.231] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:28:29.550] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:28:29.550] [info]  - CPU time elapsed: 44.171875 s
+[2026-09-30 17:28:29.550] [info]  - real time elapsed: 45.318731 s
+[2026-09-30 17:28:29.550] [info]  - ratio sim-to-real time: 0.022
+[2026-09-30 17:28:29.550] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:28:29.550] [info]  - number of realizations: 192240
+[2026-09-30 17:28:29.550] [info]  - number of steps taken / attempted: 22163 / 42519
+[2026-09-30 17:28:29.550] [info]  - number of projections: 0
+[2026-09-30 17:28:29.550] [info]  - number of iterations: 42519
+[2026-09-30 17:29:46.330] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:29:46.341] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:29:46.341] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:29:46.344] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:29:46.345] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:29:46.345] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:29:46.345] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:29:46.345] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:29:46.345] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:29:46.345] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:29:46.351] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:29:46.352] [info] -------
+[2026-09-30 17:29:46.352] [info] Manager
+[2026-09-30 17:29:46.352] [info] -------
+[2026-09-30 17:29:46.352] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:30:53.299] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:30:53.299] [info]  - CPU time elapsed: 64.312500 s
+[2026-09-30 17:30:53.299] [info]  - real time elapsed: 66.946651 s
+[2026-09-30 17:30:53.299] [info]  - ratio sim-to-real time: 0.015
+[2026-09-30 17:30:53.299] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:30:53.299] [info]  - number of realizations: 269773
+[2026-09-30 17:30:53.299] [info]  - number of steps taken / attempted: 30316 / 59864
+[2026-09-30 17:30:53.299] [info]  - number of projections: 0
+[2026-09-30 17:30:53.299] [info]  - number of iterations: 59864
+[2026-09-30 17:33:57.664] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:33:57.673] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:33:57.673] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:33:57.677] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:33:57.677] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:33:57.677] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:33:57.677] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:33:57.677] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:33:57.677] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:33:57.677] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:33:57.683] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:33:57.684] [info] -------
+[2026-09-30 17:33:57.684] [info] Manager
+[2026-09-30 17:33:57.684] [info] -------
+[2026-09-30 17:33:57.684] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:34:46.660] [info] Integration complete at final time 1.00 s.
+[2026-09-30 17:34:46.660] [info]  - CPU time elapsed: 47.250000 s
+[2026-09-30 17:34:46.660] [info]  - real time elapsed: 48.975312 s
+[2026-09-30 17:34:46.660] [info]  - ratio sim-to-real time: 0.020
+[2026-09-30 17:34:46.660] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:34:46.660] [info]  - number of realizations: 233137
+[2026-09-30 17:34:46.660] [info]  - number of steps taken / attempted: 28256 / 51220
+[2026-09-30 17:34:46.660] [info]  - number of projections: 0
+[2026-09-30 17:34:46.660] [info]  - number of iterations: 51220
+[2026-09-30 17:41:20.101] [info] Loaded model gait9dof18musc_Thelen_BigSpheres.osim from file gait9dof18musc_Thelen_BigSpheres_20160914.osim
+[2026-09-30 17:41:20.109] [warning] Couldn't find file 'foot.vtp'.
+[2026-09-30 17:41:20.109] [warning] Couldn't find file 'bofoot.vtp'.
+[2026-09-30 17:41:20.113] [warning] Couldn't find file 'l_talus.vtp'.
+[2026-09-30 17:41:20.113] [warning] Couldn't find file 'l_foot.vtp'.
+[2026-09-30 17:41:20.113] [warning] Couldn't find file 'l_bofoot.vtp'.
+[2026-09-30 17:41:20.113] [warning] Couldn't find file 'hat_spine.vtp'.
+[2026-09-30 17:41:20.113] [warning] Couldn't find file 'hat_jaw.vtp'.
+[2026-09-30 17:41:20.113] [warning] Couldn't find file 'hat_skull.vtp'.
+[2026-09-30 17:41:20.113] [warning] Couldn't find file 'hat_ribs.vtp'.
+[2026-09-30 17:41:20.118] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-09-30 17:41:20.120] [info] -------
+[2026-09-30 17:41:20.120] [info] Manager
+[2026-09-30 17:41:20.120] [info] -------
+[2026-09-30 17:41:20.120] [info] Starting integration at initial time 0.00 s...
+[2026-09-30 17:43:22.185] [info] Integration complete at final time 5.00 s.
+[2026-09-30 17:43:22.185] [info]  - CPU time elapsed: 119.343750 s
+[2026-09-30 17:43:22.185] [info]  - real time elapsed: 122.064460 s
+[2026-09-30 17:43:22.185] [info]  - ratio sim-to-real time: 0.041
+[2026-09-30 17:43:22.185] [info]  - integrator method: RungeKuttaMerson
+[2026-09-30 17:43:22.185] [info]  - number of realizations: 635179
+[2026-09-30 17:43:22.185] [info]  - number of steps taken / attempted: 77058 / 139530
+[2026-09-30 17:43:22.185] [info]  - number of projections: 0
+[2026-09-30 17:43:22.185] [info]  - number of iterations: 139530

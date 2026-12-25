@@ -1,0 +1,99 @@
+[2026-10-28 10:46:03.007] [info] Updating Model file from 40000 to latest format...
+[2026-10-28 10:46:03.014] [info] Loaded model squatToStand from file squatToStand_3dof9musc.osim
+[2026-10-28 10:46:03.195] [info] Updating Model file from 40000 to latest format...
+[2026-10-28 10:46:03.205] [info] Loaded model squatToStand from file squatToStand_3dof9musc.osim
+[2026-10-28 10:46:03.520] [info] ========================================================================
+[2026-10-28 10:46:03.520] [info] MocoCasADiSolver starting.
+[2026-10-28 10:46:03.520] [info] Wed Oct 28 10:46:03 2026
+[2026-10-28 10:46:03.520] [info] ------------------------------------------------------------------------
+[2026-10-28 10:46:03.520] [info] Costs: (total: 1)
+[2026-10-28 10:46:03.522] [info]   myeffort. MocoControlGoal, enabled: true, mode: cost, weight: 1
+[2026-10-28 10:46:03.522] [info]         control: /tau_hip_flexion_r, weight: 1
+[2026-10-28 10:46:03.522] [info]         control: /tau_knee_angle_r, weight: 1
+[2026-10-28 10:46:03.522] [info]         control: /tau_ankle_angle_r, weight: 1
+[2026-10-28 10:46:03.522] [info] Endpoint constraints: none
+[2026-10-28 10:46:03.522] [info] Kinematic constraints: (total: 1)
+[2026-10-28 10:46:03.522] [info]   kinematic_constraint_cid4. MocoConstraintInfo. number of scalar equations: 3. bounds: 0, 0, 0
+[2026-10-28 10:46:03.522] [info] Path constraints: none
+[2026-10-28 10:46:03.522] [info] States: (total: 8)
+[2026-10-28 10:46:03.523] [info]   /jointset/knee_r/knee_angle_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:03.523] [info]   /jointset/patellofemoral_r/knee_angle_r_beta/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:03.523] [info]   /jointset/knee_r/knee_angle_r/value. bounds: [-2, 0] initial: -2 final: 0
+[2026-10-28 10:46:03.523] [info]   /jointset/hip_r/hip_flexion_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:03.523] [info]   /jointset/ankle_r/ankle_angle_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:03.523] [info]   /jointset/ankle_r/ankle_angle_r/value. bounds: [-0.5, 0.7] initial: -0.5 final: 0
+[2026-10-28 10:46:03.523] [info]   /jointset/hip_r/hip_flexion_r/value. bounds: [-2, 0.5] initial: -2 final: 0
+[2026-10-28 10:46:03.523] [info]   /jointset/patellofemoral_r/knee_angle_r_beta/value. bounds: [-5, 5]
+[2026-10-28 10:46:03.523] [info] Controls: (total: 3)
+[2026-10-28 10:46:03.523] [info]   /tau_hip_flexion_r. bounds: [-1, 1]
+[2026-10-28 10:46:03.523] [info]   /tau_knee_angle_r. bounds: [-1, 1]
+[2026-10-28 10:46:03.523] [info]   /tau_ankle_angle_r. bounds: [-1, 1]
+[2026-10-28 10:46:03.523] [info] Input controls: none
+[2026-10-28 10:46:03.523] [info] Parameters: none
+[2026-10-28 10:46:04.040] [info] Number of threads: 16
+[2026-10-28 10:46:43.149] [info] Updating Model file from 40000 to latest format...
+[2026-10-28 10:46:43.160] [info] Loaded model squatToStand from file squatToStand_3dof9musc.osim
+[2026-10-28 10:46:43.368] [info] Updating Model file from 40000 to latest format...
+[2026-10-28 10:46:43.377] [info] Loaded model squatToStand from file squatToStand_3dof9musc.osim
+[2026-10-28 10:46:43.705] [info] ========================================================================
+[2026-10-28 10:46:43.705] [info] MocoCasADiSolver starting.
+[2026-10-28 10:46:43.705] [info] Wed Oct 28 10:46:43 2026
+[2026-10-28 10:46:43.705] [info] ------------------------------------------------------------------------
+[2026-10-28 10:46:43.705] [info] Costs: (total: 1)
+[2026-10-28 10:46:43.705] [info]   myeffort. MocoControlGoal, enabled: true, mode: cost, weight: 1
+[2026-10-28 10:46:43.705] [info]         control: /tau_hip_flexion_r, weight: 1
+[2026-10-28 10:46:43.706] [info]         control: /tau_knee_angle_r, weight: 1
+[2026-10-28 10:46:43.706] [info]         control: /tau_ankle_angle_r, weight: 1
+[2026-10-28 10:46:43.706] [info] Endpoint constraints: none
+[2026-10-28 10:46:43.707] [info] Kinematic constraints: (total: 1)
+[2026-10-28 10:46:43.707] [info]   kinematic_constraint_cid4. MocoConstraintInfo. number of scalar equations: 3. bounds: 0, 0, 0
+[2026-10-28 10:46:43.707] [info] Path constraints: none
+[2026-10-28 10:46:43.707] [info] States: (total: 8)
+[2026-10-28 10:46:43.707] [info]   /jointset/knee_r/knee_angle_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:43.708] [info]   /jointset/patellofemoral_r/knee_angle_r_beta/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:43.708] [info]   /jointset/knee_r/knee_angle_r/value. bounds: [-2, 0] initial: -2 final: 0
+[2026-10-28 10:46:43.708] [info]   /jointset/hip_r/hip_flexion_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:43.708] [info]   /jointset/ankle_r/ankle_angle_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:46:43.708] [info]   /jointset/ankle_r/ankle_angle_r/value. bounds: [-0.5, 0.7] initial: -0.5 final: 0
+[2026-10-28 10:46:43.708] [info]   /jointset/hip_r/hip_flexion_r/value. bounds: [-2, 0.5] initial: -2 final: 0
+[2026-10-28 10:46:43.708] [info]   /jointset/patellofemoral_r/knee_angle_r_beta/value. bounds: [-5, 5]
+[2026-10-28 10:46:43.708] [info] Controls: (total: 3)
+[2026-10-28 10:46:43.708] [info]   /tau_hip_flexion_r. bounds: [-1, 1]
+[2026-10-28 10:46:43.708] [info]   /tau_knee_angle_r. bounds: [-1, 1]
+[2026-10-28 10:46:43.708] [info]   /tau_ankle_angle_r. bounds: [-1, 1]
+[2026-10-28 10:46:43.708] [info] Input controls: none
+[2026-10-28 10:46:43.708] [info] Parameters: none
+[2026-10-28 10:46:44.196] [info] Number of threads: 16
+[2026-10-28 10:47:18.877] [info] Updating Model file from 40000 to latest format...
+[2026-10-28 10:47:18.886] [info] Loaded model squatToStand from file squatToStand_3dof9musc.osim
+[2026-10-28 10:47:19.100] [info] Updating Model file from 40000 to latest format...
+[2026-10-28 10:47:19.106] [info] Loaded model squatToStand from file squatToStand_3dof9musc.osim
+[2026-10-28 10:47:19.425] [info] ========================================================================
+[2026-10-28 10:47:19.425] [info] MocoCasADiSolver starting.
+[2026-10-28 10:47:19.425] [info] Wed Oct 28 10:47:19 2026
+[2026-10-28 10:47:19.425] [info] ------------------------------------------------------------------------
+[2026-10-28 10:47:19.425] [info] Costs: (total: 1)
+[2026-10-28 10:47:19.425] [info]   myeffort. MocoControlGoal, enabled: true, mode: cost, weight: 1
+[2026-10-28 10:47:19.425] [info]         control: /tau_hip_flexion_r, weight: 1
+[2026-10-28 10:47:19.425] [info]         control: /tau_knee_angle_r, weight: 1
+[2026-10-28 10:47:19.425] [info]         control: /tau_ankle_angle_r, weight: 1
+[2026-10-28 10:47:19.425] [info] Endpoint constraints: none
+[2026-10-28 10:47:19.425] [info] Kinematic constraints: (total: 1)
+[2026-10-28 10:47:19.425] [info]   kinematic_constraint_cid4. MocoConstraintInfo. number of scalar equations: 3. bounds: 0, 0, 0
+[2026-10-28 10:47:19.425] [info] Path constraints: none
+[2026-10-28 10:47:19.425] [info] States: (total: 8)
+[2026-10-28 10:47:19.425] [info]   /jointset/knee_r/knee_angle_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:47:19.425] [info]   /jointset/patellofemoral_r/knee_angle_r_beta/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:47:19.425] [info]   /jointset/knee_r/knee_angle_r/value. bounds: [-2, 0] initial: -2 final: 0
+[2026-10-28 10:47:19.425] [info]   /jointset/hip_r/hip_flexion_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:47:19.425] [info]   /jointset/ankle_r/ankle_angle_r/speed. bounds: [-50, 50] initial: 0 final: 0
+[2026-10-28 10:47:19.425] [info]   /jointset/ankle_r/ankle_angle_r/value. bounds: [-0.5, 0.7] initial: -0.5 final: 0
+[2026-10-28 10:47:19.425] [info]   /jointset/hip_r/hip_flexion_r/value. bounds: [-2, 0.5] initial: -2 final: 0
+[2026-10-28 10:47:19.425] [info]   /jointset/patellofemoral_r/knee_angle_r_beta/value. bounds: [-5, 5]
+[2026-10-28 10:47:19.425] [info] Controls: (total: 3)
+[2026-10-28 10:47:19.425] [info]   /tau_hip_flexion_r. bounds: [-1, 1]
+[2026-10-28 10:47:19.425] [info]   /tau_knee_angle_r. bounds: [-1, 1]
+[2026-10-28 10:47:19.425] [info]   /tau_ankle_angle_r. bounds: [-1, 1]
+[2026-10-28 10:47:19.425] [info] Input controls: none
+[2026-10-28 10:47:19.425] [info] Parameters: none
+[2026-10-28 10:47:20.108] [info] Number of threads: 16
